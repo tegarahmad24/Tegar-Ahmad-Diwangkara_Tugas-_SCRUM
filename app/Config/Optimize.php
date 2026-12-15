@@ -6,8 +6,8 @@ namespace Config;
 class Optimize
 {
     
-    public bool $configCacheEnabled = false;
+    public bool $configCacheEnabled = true;
 
     
-    public bool $locatorCacheEnabled = false;
+    public bool $locatorCacheEnabled = true;
 }
